@@ -1,0 +1,16 @@
+{
+  "name": "jz-personal-copilot-skills",
+  "owner": { "name": "Dimitrios Stamatakis", "email": "jimzordgtx@gmail.com" },
+  "metadata": {
+    "description": "Personally crafted Copilot Skills for enhanced productivity and automation",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "sdd-openspec",
+      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities",
+      "version": "0.1.0",
+      "source": "./plugins/sdd/openspec"
+    }
+  ]
+}
